@@ -43,7 +43,7 @@ print("Daily sales:", sales)
 print("Total sales:", total)
 print("Total average:", average)
 
-   #question 7
+  
 
 
   
